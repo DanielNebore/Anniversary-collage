@@ -3,23 +3,44 @@
     padding: 0;
     box-sizing: border-box;
 }
-body {
+/* body {
     padding: 20px 10px;
     font-family: sans-serif;
     background: white;
+} */
+
+body {
+  padding: 20px 10px;
+  font-family: sans-serif;
+  background: white;
+  display: flex;
+  justify-content: center;
 }
-.container {
+
+/* .container {
     display: flex;
     flex-direction: column;
     margin: 0 auto;
-    max-width: 1300px;
+    max-width: 900px;
     align-items: center;
+
+} */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  max-width: 420px;   /* <-- ubah dari 900px ke 420px */
+  align-items: center;
+  width: 100%;
 }
+
 
 .wrap-angka {
     position: relative;
     display: block;
     height: 620px;
+
 }
 
 .bungkus-22 {
