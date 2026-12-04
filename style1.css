@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    padding: 20px 10px;
+    /* background: #111; */
+    font-family: sans-serif;
+    background: white;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    max-width: 1300px;
+    align-items: center;
+}
+
+.wrap-angka {
+  display: inline-block;
+  /* buat dia menyesuaikan tinggi hasil scale */
+}
+
+
+.bungkus-22 {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    /* scale dasar untuk laptop */
+    transform: scale(1);
+    transform-origin: top center;
+}
+
+.satu-angka-dua {
+    display: flex;
+    flex-direction: column;
+}
+
+.box1 {
+    margin-left: 70px;
+    margin-bottom: 5px;
+}
+.box2, .box3, .box4, .box5, .box6 {
+    margin-bottom: 5px;
+}
+.box7 {
+    margin-bottom: 0px;
+}
+
+.big-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.big-box2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.big-box3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 500px;
+}
+.big-box4 {
+    display: flex;
+    justify-content: flex-end;
+    width: 500px;
+    gap: 5px;
+    align-items: center;
+}
+.card-box {
+    display: flex;
+    gap: 5px;
+    width: 450px;
+    justify-content: flex-end;
+}
+.big-box5 {
+    display: flex;
+    gap: 5px;
+    width: 380px;
+    justify-content: space-between;
+}
+.big-box6 {
+    display: flex;
+    gap: 5px;
+    width: 500px;
+}
+
+.foto-kotak {
+    overflow: hidden;
+    border-radius: 3px;
+    width: 100%;
+    height: 100%;
+}
+.foto-kotak img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* ukuran kotak (sama persis seperti punya kamu) */
+.box-pics {
+    width: 100px;
+    height: 50px;
+    background: #000;
+}
+.box-pic {
+    width: 150px;
+    height: 50px;
+    background: #000;
+}
+.box-pic3 {
+    width: 80px;
+    height: 70px;
+    background: #000;
+    align-self: flex-end;
+}
+.box-pic4 {
+    width: 170px;
+    height: 70px;
+    background: #000;
+}
+.box-pic5 {
+    width: 140px;
+    height: 70px;
+    background: #000;
+}
+.box-pic6-baris3 {
+    width: 170px;
+    height: 90px;
+    background: #000;
+}
+.box-pic7-baris3 {
+    width: 160px;
+    height: 90px;
+    background: #000;
+}
+.box-pic6 {
+    width: 70px;
+    height: 60px;
+    background: #000;
+    align-self: flex-end;
+}
+.box-pic7 {
+    width: 60px;
+    height: 80px;
+    background: #000;
+    align-self: flex-end;
+}
+.box-pic8 {
+    width: 65px;
+    height: 60px;
+    background: #000;
+    align-self: flex-start;
+}
+.box-pic9 {
+    width: 70px;
+    height: 60px;
+    background: #000;
+}
+.box-pic10 {
+    width: 70px;
+    height: 65px;
+    background: #000;
+    align-self: flex-end;
+}
+.box-pic11 {
+   
+    width: 75px;
+    height: 65px;
+    background: #000;
+}
+.box-pic12 {
+    align-self: flex-end;
+    width: 65px;
+    height: 65px;
+    background: #000;
+}
+.box-pic13 {
+    width: 75px;
+    height: 65px;
+    background: #000;
+}
+.box-pic14 {
+    width: 80px;
+    height: 70px;
+    background: #000;
+}
+.box-pic15 {
+    width: 90px;
+    height: 80px;
+    background: #000;
+}
+.box-pic16 {
+    width: 160px;
+    height: 80px;
+    background: #000;
+}
+.box-pic17 {
+    width: 140px;
+    height: 80px;
+    background: #000;
+}
+.box-pic18 {
+    width: 190px;
+    height: 130px;
+    background: #000;
+}
+.box-pic19 {
+    width: 300px;
+    height: 130px;
+    background: #000;
+}
+
+.div-box {
+    align-self: flex-end;
+}
+.div-box1 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.div-box2 {
+    display: flex;
+}
+
+.word {
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: black;
+}
+.word h1 {
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    text-align: center;
+}
+.word h2 {
+    font-size: clamp(1rem, 2.2vw, 1.4rem);
+    text-align: center;
+}
+.tgl {
+    margin-top: 10px;
+    text-align: center;
+    color: black;
+    font-size: clamp(0.85rem, 2vw, 1rem);
+}
+/* ========= RESPONSIVE ========= */
+@media (max-width: 1200px) {
+    .bungkus-22 {
+        transform: scale(0.92);
+    }
+}
+@media (max-width: 992px) {
+    .bungkus-22 {
+        transform: scale(0.75);
+    }
+}
+@media (max-width: 768px) {
+    .bungkus-22 {
+        transform: scale(0.58);
+        transform-origin: top center;
+    }
+    body {
+        padding: 10px 5px;
+    }
+    .word {
+        margin-top: 4px;
+    }
+}
+@media (max-width: 576px) {
+    .bungkus-22 {
+        transform: scale(0.42);
+    }
+}
+@media (max-width: 400px) {
+    .bungkus-22 {
+        transform: scale(0.33);
+    }
+    .word {
+        margin-top: 2px;
+    }
+}
+
+
+/* Animasi kotak foto */
+.foto-kotak {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.foto-kotak.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Animasi hover gambar */
+.foto-kotak img {
+    transition: transform 0.4s ease;
+}
+.foto-kotak:hover img {
+    transform: scale(1.08);
+}
+
+/* Awal: teks juga hilang */
+.word, .tgl {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.word.teks-muncul,
+.tgl.teks-muncul {
+    opacity: 1;
+    transform: translateY(0);
+}
